@@ -1,0 +1,2 @@
+Where can I follow development or contribute?
+Visit the source repository at [AungPyaeSoneUCS/TheHostelGame](https://github.com/AungPyaeSoneUCS/TheHostelGame) and read the [Contributing](https://www.google.com/search?q=./Contributing) guide.
