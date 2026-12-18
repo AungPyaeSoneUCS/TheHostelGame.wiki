@@ -26,7 +26,7 @@ Investigate the 1998 dormitory haunting through exploration, evidence, and decla
 ## Run locally
 
 ```bash
-git clone https://github.com/AungPyaeSoneUCS/TheHostelGame.git
+git clone [https://github.com/AungPyaeSoneUCS/TheHostelGame.git](https://github.com/AungPyaeSoneUCS/TheHostelGame.git)
 cd TheHostelGame
 npm install
 npm run dev
